@@ -60,7 +60,7 @@ python [main_file].py --image original_img/[sample].jpg
 ## Authors
 
 - Ngo Tran Ngan Do – [GitHub](https://github.com/LeoWestSide)
-- Cao Do Tri Dung - [Github](https://github.con/TriDung2802)
+- Cao Do Tri Dung - [Github](https://github.com/TriDung2802)
 - Nguyen Cong Dai Loc - [Github](https://github.com/LocSoDa1204)
 
 ## Acknowledgements
